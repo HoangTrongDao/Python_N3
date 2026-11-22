@@ -1,0 +1,10 @@
+n,m = map(int,input().split())
+a = set(map(int,input().split()))
+b = set(map(int,input().split()))
+
+giao = sorted(a&b)
+hieu_AB = sorted(a-b)
+hieu_BA = sorted(b-a)
+print(*giao)
+print(*hieu_AB)
+print(*hieu_BA)
