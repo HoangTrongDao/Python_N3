@@ -9,15 +9,13 @@ def nt(n):
             return False
     return True
 
-# Đọc toàn bộ dữ liệu đầu vào bất kể xuống dòng hay khoảng trắng
 data = sys.stdin.read().split()
 
 if data:
     n = int(data[0])
-    # Lấy đúng n phần tử tiếp theo
+
     a = list(map(int, data[1:n+1]))
-    
-    # Tạo mảng B loại bỏ phần tử trùng lặp nhưng VẪN GIỮ NGUYÊN THỨ TỰ xuất hiện
+   
     b = []
     da_co = set()
     for x in a:

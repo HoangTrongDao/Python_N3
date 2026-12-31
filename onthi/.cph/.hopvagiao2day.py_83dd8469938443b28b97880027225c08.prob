@@ -1,0 +1,1 @@
+{"name":"Local: hopvagiao2day","url":"d:\\LAP_TRINH\\PY_THON\\PYTHON_PTIT\\onthi\\hopvagiao2day.py","tests":[{"id":1795458968375,"input":"1\n5 6\n1 2 3 4 5\n3 4 5 6 7 8","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\LAP_TRINH\\PY_THON\\PYTHON_PTIT\\onthi\\hopvagiao2day.py","group":"local","local":true}

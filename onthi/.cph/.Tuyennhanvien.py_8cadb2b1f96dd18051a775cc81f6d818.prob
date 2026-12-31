@@ -1,0 +1,1 @@
+{"name":"Local: Tuyennhanvien","url":"d:\\LAP_TRINH\\PY_THON\\PYTHON_PTIT\\onthi\\Tuyennhanvien.py","tests":[{"id":1796466758104,"input":"3\nNguyen Thai Binh\n45\n75\nLe Cong Hoa\n4\n4.5\nPhan Van Duc\n56\n56","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\LAP_TRINH\\PY_THON\\PYTHON_PTIT\\onthi\\Tuyennhanvien.py","group":"local","local":true}
